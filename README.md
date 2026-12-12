@@ -41,4 +41,4 @@ Throughout this course, I used generative AI tools such as ChatGPT and Google Ge
 
 ## Link to the Project Notebooks<br>
 
-[Link to Project on Google]([https://drive.google.com/drive/folders/11kfe4zo_RVYWTvv4mLzVmvQ5mi6LtRI6](https://drive.google.com/drive/u/0/folders/11kfe4zo_RVYWTvv4mLzVmvQ5mi6LtRl6?q=sharedwith:public%20parent:11kfe4zo_RVYWTvv4mLzVmvQ5mi6LtRl6))
+[Link to Project on Google]((https://drive.google.com/drive/u/0/folders/11kfe4zo_RVYWTvv4mLzVmvQ5mi6LtRl6?q=sharedwith:public%20parent:11kfe4zo_RVYWTvv4mLzVmvQ5mi6LtRl6))
